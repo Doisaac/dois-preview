@@ -1,5 +1,13 @@
 @import 'tailwindcss';
 
+@font-face {
+  font-family: 'Inter';
+  src: url('./inter.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+}
+
 @theme {
   /* Colors */
   --color-primary: #09f;
@@ -8,6 +16,9 @@
 
   /* Breakpoints */
   --breakpoint-xs: 350px;
+
+  /* Fonts */
+  --font-sans: 'Inter', system-ui, sans-serif;
 }
 
 .social-button {
