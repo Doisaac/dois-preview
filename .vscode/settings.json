@@ -1,0 +1,12 @@
+{
+  "cSpell.words": [
+    "dois",
+    "doisaac",
+    "Doisaac",
+    "douglas"
+  ],
+  "livePreview.defaultPreviewPath": "/index.html",
+  "files.associations": {
+    "*.css": "tailwindcss"
+  }
+}
